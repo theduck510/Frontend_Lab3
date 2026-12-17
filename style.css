@@ -1,0 +1,326 @@
+@font-face {
+    font-family: MinecraftTeen;
+    src: url("fonts/PixelifySans-Medium.ttf");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: MinecraftBaby;
+    src: url("fonts/PixelifySans-Regular.ttf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: MinecraftAdult;
+    src: url("fonts/PixelifySans-Bold.ttf");
+    font-weight: 700;
+}
+
+
+h1 {
+    font-family: MinecraftAdult;
+}
+
+h2 {
+    font-family: MinecraftTeen;
+}
+
+p {
+    font-family: MinecraftBaby;
+}
+
+a {
+    font-family: MinecraftAdult;
+}
+
+header {
+    background-color:
+        #2e4c7d;
+    color: #c89d82;
+    margin: 10px;
+    padding: 1px 20px 10px;
+    border: 2px solid #9ebeef;
+    border-radius: 10px;
+
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 20px;
+    padding: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+header a {
+    background-color: rgba(76, 110, 164, 0.8);
+    backdrop-filter: blur(20px);
+    box-shadow: 1px 1px 3px rgba(158, 190, 239, 0.4);
+    text-decoration: none;
+    color: #c89d82;
+    padding: 5px 10px;
+    border: 1px solid #9ebeef;
+    border-radius: 10px;
+    text-shadow: 6px 3px 6px rgba(146, 173, 221, 0.6);
+    font-weight: bold;
+    display: inline-block;
+    white-space: nowrap;
+
+    transition: transform 0.3s ease-in, color, background-color 0.3s ease-in;
+}
+
+header a:hover {
+    color: #dc9162;
+    background-color: rgba(146, 173, 221, 0.6);
+    transform: scale(1.2);
+}
+
+
+body {
+    font-size: clamp(12px, 3vw, 28px);
+
+
+
+    display: flex;
+    flex-direction: column;
+    background-color: #e9f0f2;
+    min-height: 100vh;
+
+}
+
+body>div {
+    display: flex;
+    gap: 30px;
+
+
+}
+
+main {
+    border-radius: 10px;
+    color: #4d392f;
+
+
+    flex: 3;
+}
+
+main h2 {
+    color: #cdb5a9;
+}
+
+
+
+aside {
+    background-color: #809ac7;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    border: 3px solid #9ebeef;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+    margin: 10px 10px 10px 1px;
+    overflow: hidden;
+
+}
+
+aside img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+}
+
+
+
+section {
+    background-color: #809ac7;
+    border: 2px solid #9ebeef;
+    border-radius: 10px;
+    margin: 10px 1px 10px 10px;
+    padding: 1px 20px 1px;
+}
+
+
+
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+
+
+
+}
+
+footer li {
+    list-style: none;
+}
+
+footer ul {
+    margin: 0;
+    padding: 0;
+}
+
+footer a {
+    text-decoration: none;
+    color: #4d392f;
+}
+
+
+.divF0w0 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.divF0w0 a {
+    background-color: rgba(76, 110, 164, 0.8);
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 1px 1px 3px rgba(158, 190, 239, 0.4);
+    text-decoration: none;
+    color: #c89d82;
+    padding: 5px 10px;
+    border: 1px solid #9ebeef;
+    border-radius: 10px;
+    text-shadow: 6px 3px 6px rgba(146, 173, 221, 0.6);
+    font-weight: bold;
+    white-space: nowrap;
+
+    transition:
+        transform 0.3s ease-in, color 0.3s ease-in,
+        box-shadow 0.3s ease-in,
+        filter 0.3s ease-in,
+        border 0.3s ease-in;
+
+
+}
+
+.divF0w0 a:hover {
+    color: #fa8943;
+    transform: scale(1.07);
+    box-shadow: 4px 4px 6px rgba(165, 195, 241, 0.5);
+    border: 2px solid #f29c66;
+    filter: brightness(1.3);
+
+}
+
+
+.sectionFlex {
+    padding-bottom: 40px;
+}
+
+.divG_G {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    grid-auto-rows: auto;
+    text-align: center;
+}
+
+.divG_G a {
+    background-color: rgba(76, 110, 164, 0.8);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 1px 1px 3px rgba(158, 190, 239, 0.4);
+    text-decoration: none;
+    color: #c89d82;
+    padding: 5px 10px;
+    border: 1px solid #9ebeef;
+    border-radius: 10px;
+    text-shadow: 6px 3px 6px rgba(146, 173, 221, 0.6);
+    font-weight: bold;
+
+    transition:
+        transform 0.3s ease-in, color 0.3s ease-in,
+        box-shadow 0.3s ease-in,
+        filter 0.3s ease-in,
+        border 0.3s ease-in;
+
+}
+
+.divG_G a:hover {
+    color: #dc9162;
+    box-shadow: 4px 4px 6px rgba(165, 195, 241, 0.5);
+    border: 3px solid #f29c66;
+    transform: scale(1.07);
+    filter: brightness(1.3);
+}
+
+.sectionGrid {
+    padding-bottom: 40px;
+}
+
+
+
+@media (max-width: 700px) {
+    .divG_G {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body>div {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 450px) {
+    .divG_G {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .divF0w0 {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
+
+.Astronomy {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/02_astronomy.jpg");
+}
+
+.Biology {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/05_biology.jpg");
+}
+
+.Physics {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/01_physics.jpg");
+}
+
+.Medicine {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/03_medicine.jpg");
+}
+
+.Technology {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/04_technology.jpg");
+
+}
+
+.Chemistry {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/06_chemistry.jpg");
+}
+
+.Mathematics {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/07_mathematics.jpg");
+}
+
+.Geology {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/08_geology.jpg");
+}
+
+.Neuroscience {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/09_neuroscience.jpg");
+}
+
+.ComputerScience {
+    background-image: linear-gradient(rgba(42, 93, 160, 0.257), rgba(19, 44, 93, 0.5)), url("images/10_computer_science.jpg");
+}
